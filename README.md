@@ -1,6 +1,8 @@
 # belajar-vue
 
-This template should help get you started developing with Vue 3 in Vite.
+**Proyek Pembelajaran - Kelas 2B JTIK 2026**
+
+Proyek ini adalah bagian dari pembelajaran Vue 3 dan Vite untuk siswa-siswi kelas 2B JTIK tahun 2026. Template ini dirancang untuk membantu Anda memulai pengembangan dengan Vue 3 menggunakan Vite.
 
 ## Recommended IDE Setup
 
