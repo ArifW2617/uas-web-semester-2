@@ -4,7 +4,6 @@ import HomeView from '../views/HomeView.vue'
 import DestinasiView from '../views/DestinasiView.vue'
 import KulinerView from '../views/KulinerView.vue'
 import BudayaView from '../views/BudayaView.vue'
-import RencanaView from '../views/RencanaView.vue'
 
 const router = createRouter({
   history: createWebHistory(),
@@ -32,11 +31,6 @@ const router = createRouter({
       path: '/budaya',
       name: 'budaya',
       component: BudayaView,
-    },
-    {
-      path: '/rencana',
-      name: 'rencana',
-      component: RencanaView,
     },
   ],
 })
